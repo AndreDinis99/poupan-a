@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Base de dados local (dados pessoais)
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vite
+node_modules/
+dist/
+
+# Diversos
+*.log
+.vscode/*
+!.vscode/extensions.json
+
+# Configuração local do Claude Code
+.claude/
